@@ -83,3 +83,88 @@ button:hover {
     font-size: 16px;
     color: #d32f2f;
 }
+
+#leaderboard {
+    margin: 20px auto;
+    max-width: 620px;
+}
+
+#leaderboard h2 {
+    color: #333;
+}
+
+#leaderboard table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+#leaderboard th,
+#leaderboard td {
+    padding: 8px;
+    border: 1px solid #bbb;
+}
+
+body.dark-mode #leaderboard h2 {
+    color: #f1f1f1;
+}
+
+body.dark-mode #leaderboard table {
+    background: #2b2f31;
+}
+
+body.dark-mode #leaderboard th,
+body.dark-mode #leaderboard td {
+    border-color: #687176;
+}
+
+body.dark-mode {
+    background: #181a1b;
+    color: #f1f1f1;
+}
+
+body.dark-mode h1 {
+    color: #f1f1f1;
+}
+
+body.dark-mode select {
+    background: #2b2f31;
+    color: #f1f1f1;
+    border-color: #687176;
+}
+
+body.dark-mode #sudoku-board {
+    border-color: #d0d0d0;
+    background: #242729;
+}
+
+body.dark-mode .sudoku-cell {
+    border-color: #687176;
+    background: #2b2f31;
+    color: #f1f1f1;
+}
+
+body.dark-mode .sudoku-cell:focus {
+    background: #174b5a;
+}
+
+body.dark-mode .sudoku-cell.prefilled {
+    background: #464b4e;
+    color: #ffffff;
+}
+
+body.dark-mode .sudoku-cell.incorrect {
+    background: #7f3030;
+}
+
+body.dark-mode button {
+    background: #3d82c4;
+}
+
+body.dark-mode button:hover {
+    background: #5799d6;
+}
+
+body.dark-mode #message {
+    color: #ffaaa3 !important;
+}
